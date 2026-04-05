@@ -12,6 +12,5 @@ Sistema simples que simula o funcionamento de um parquímetro de estacionamento.
 ## Tecnologias utilizadas
 
 - HTML
-- CSS
-- JavaScript
+- Java
 
