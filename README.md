@@ -11,6 +11,16 @@ Sistema simples que simula o funcionamento de um parquímetro de estacionamento.
 
 ## Tecnologias utilizadas
 
-- HTML
 - Java
 
+
+## Diagramas UML
+
+### Diagrama de Caso de Uso
+![Caso de Uso](Diagramas UML/DIAGRAMA DE CASO DE USO.png)
+
+### Diagrama de Classes
+![Classes](Diagramas UML/Diagrama de Classes.drawio)
+
+### Diagrama de relacionamentos
+![DER](Diagramas UML/Diagrama de entidade e relacionamento.png)
